@@ -2,7 +2,7 @@
 
 [View the live visualization](https://kelseascarlett-wq.github.io/investigation-notation/)
 
-A small time-based visualization of a corporate-entity verification process, updated through November 15, 2026.
+A small time-based visualization of a corporate-entity verification process, updated through November 30, 2026.
 
 ## Encodings
 
