@@ -3,51 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Work-in-progress visualizations for a corporate entity-verification investigation.">
-  <title>Investigation Notation — Work in Progress</title>
-  <style>
-    :root { color-scheme:dark; --bg:#050505; --ink:#f3f0e8; --muted:#9b9992; --rule:#292929; --accent:#ff6b4a; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    main { width:min(1200px,calc(100% - 40px)); margin:0 auto; padding:72px 0 96px; }
-    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; }
-    h1 { max-width:900px; margin:18px 0 24px; font:400 clamp(3.6rem,10vw,8.5rem)/.84 Georgia,"Times New Roman",serif; letter-spacing:-.06em; }
-    .dek { max-width:720px; margin:0 0 70px; color:var(--muted); font:400 1.2rem/1.55 Georgia,"Times New Roman",serif; }
-    .works { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--rule); }
-    article { min-height:280px; padding:34px 34px 38px 0; border-bottom:1px solid var(--rule); }
-    article:nth-child(odd) { border-right:1px solid var(--rule); padding-right:34px; }
-    article:nth-child(even) { padding-left:34px; }
-    .number { color:var(--accent); font-size:.75rem; letter-spacing:.12em; }
-    h2 { margin:42px 0 15px; font:400 clamp(2rem,4vw,3.5rem)/1 Georgia,"Times New Roman",serif; letter-spacing:-.04em; }
-    p { color:var(--muted); line-height:1.55; }
-    a { display:inline-block; margin-top:18px; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--accent); padding-bottom:4px; }
-    a:hover,a:focus-visible { color:var(--accent); }
-    footer { color:#77756f; margin-top:36px; font-size:.76rem; }
-    @media (max-width:720px) { .works { grid-template-columns:1fr; } article,article:nth-child(odd),article:nth-child(even) { border-right:0; padding:30px 0; } }
-  </style>
+  <title>Today's Visualizations</title>
 </head>
 <body>
-  <main>
-    <header>
-      <p class="eyebrow">Corporate identity verification · work in progress</p>
-      <h1>Investigation Notation</h1>
-      <p class="dek">Interactive studies of how an entity-resolution investigation moves through time, evidence sources, uncertainty, redirection, and verification.</p>
-    </header>
-    <section class="works" aria-label="Current visualizations">
-      <article>
-        <span class="number">01</span>
-        <h2>Spatial field</h2>
-        <p>A continuously animated 24-event trajectory. Time, investigative location, source of attention, decision, and recorded intensity form the three-dimensional path.</p>
-        <a href="spatial-field.html">Open the spatial animation →</a>
-      </article>
-      <article>
-        <span class="number">02–04</span>
-        <h2>Research log suite</h2>
-        <p>A proportional research timeline, explicit decision workflow, and evidence-based effort–progress scatterplot drawn from the same investigation log.</p>
-        <a href="research-log.html">Open the research visualizations →</a>
-      </article>
-    </section>
-    <footer>Source: Corporate Entity Verification Log, “Emotional State tracking.”</footer>
-  </main>
+  <img src="Decision%20Tree%20Visualization.png" alt="Decision Tree Visualization">
+  <video src="Directional%20Time-Lapse.mp4" controls></video>
+  <video src="Entity%20Verification%20Animation.mp4" controls></video>
 </body>
 </html>
