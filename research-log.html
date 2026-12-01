@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A time-based visualization of a corporate registry investigation.">
+  <title>Investigation Notation — Research Log</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="masthead">
+      <p class="eyebrow">Corporate entity verification log</p>
+      <h1>Investigation<br>Notation</h1>
+      <p class="dek">A time-based record of how one verification attempt moved through uncertainty, redirection, and resolution.</p>
+    </header>
+    <section class="method" aria-labelledby="method-title">
+      <h2 id="method-title">What the visual encodes</h2>
+      <div class="method-grid">
+        <p><strong>Horizontal position</strong><span>Actual elapsed time, November 14–15</span></p>
+        <p><strong>Vertical position + color</strong><span>Research source or context</span></p>
+        <p><strong>Point shape</strong><span>Continue, redirect, complete, suspend, or defer</span></p>
+        <p><strong>Point size</strong><span>Recorded emotional intensity, 1–5</span></p>
+        <p><strong>Lower bands</strong><span>Cumulative evidence progress and emotional state</span></p>
+      </div>
+      <p class="method-note">The trajectory uses the recorded source, decision, emotion, intensity, evidence outcome, and timestamp. Emotional categories organize the original descriptions for visualization; they are an analytical classification, not additional observations.</p>
+    </section>
+    <section class="visual" aria-labelledby="timeline-title">
+      <div class="visual-head">
+        <div><p class="section-number">01</p><h2 id="timeline-title">The research path</h2></div>
+        <button id="replay" type="button">Replay continuously</button>
+      </div>
+      <div id="legend" class="legend" aria-label="Emotion category legend"></div>
+      <div class="chart-wrap">
+        <svg id="timeline" role="img" aria-labelledby="timeline-title timeline-desc"></svg>
+        <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+        <p id="timeline-desc" class="sr-only">Thirteen investigation events positioned by elapsed time. Source determines lane and color, decision determines shape, point size shows emotional intensity, and lower bands show evidence progress and emotional state.</p>
+      </div>
+      <div class="scrubber-wrap">
+        <label for="scrubber">Elapsed time <output id="clock">6:30 AM</output></label>
+        <input id="scrubber" type="range" min="0" max="328" value="0" step="0.1">
+      </div>
+      <p class="timeline-count-note">Evidence band counting rule: it rises once when a logged event produces a new research outcome and remains flat for pauses or deferred work. It is an event tally, not a measure of effort, productivity, or the relative importance of an outcome.</p>
+    </section>
+    <section id="event-detail" class="detail" aria-live="polite">
+      <div class="detail-index" id="detail-index">01</div>
+      <div>
+        <p class="detail-meta"><span id="detail-time"></span> · <span id="detail-category"></span> · intensity <span id="detail-intensity"></span>/5</p>
+        <h2 id="detail-event"></h2>
+        <dl>
+          <div><dt>Evidence outcome</dt><dd id="detail-evidence"></dd></div>
+          <div><dt>Decision</dt><dd id="detail-decision"></dd></div>
+          <div><dt>Original emotional record</dt><dd id="detail-emotion"></dd></div>
+          <div><dt>Research note</dt><dd id="detail-note"></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="tree-section" aria-labelledby="tree-title">
+      <div class="tree-head"><p class="section-number">02</p><h2 id="tree-title">The decision path</h2></div>
+      <p class="tree-intro">The same log viewed as a research workflow with explicit decision gates. Rectangles are events, tests, or planned actions; diamonds are questions; outlined nodes mark paused or deferred work.</p>
+      <div class="tree-wrap"><svg id="decision-tree" role="img" aria-label="Research workflow from the ICIJ hypothesis through the completed UK feasibility test, planned notebook audit, and deferred Rotenberg reconstruction"></svg></div>
+    </section>
+    <section class="scatter-section" aria-labelledby="scatter-title">
+      <div class="tree-head"><p class="section-number">03</p><h2 id="scatter-title">Verification episodes</h2></div>
+      <p class="tree-intro">Each eligible point represents one completed verification task. The x-axis requires recorded active research minutes; the y-axis reports corporate-identity claims resolved through sufficient supporting or excluding evidence.</p>
+      <div class="scatter-wrap">
+        <svg id="effort-scatter" role="img" aria-label="Scatterplot of active research duration and corporate identity claims resolved for the Bahamas and United Kingdom verification episodes"></svg>
+        <div id="scatter-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+      </div>
+      <div id="episode-records" class="episode-records" aria-label="Verification episode records"></div>
+    </section>
+    <footer><p>Source: Corporate Entity Verification Log, “Emotional State tracking.” Data loaded from a separate CSV.</p></footer>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
